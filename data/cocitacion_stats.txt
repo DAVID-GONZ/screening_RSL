@@ -1,0 +1,30 @@
+============================================================
+RED DE CO-CITACIÓN — threshold >= 2
+============================================================
+Nodos (autores citados) : 237
+Enlaces                 : 3002
+Densidad                : 0.1073
+
+TOP 15 AUTORES MÁS CO-CITADOS (por fuerza total):
+  Lederman, N.                        links=161  fuerza= 513
+  Abd‐El‐Khalick, F.                  links=140  fuerza= 443
+  Schwartz, R.                        links=135  fuerza= 425
+  Osborne, J.                         links=143  fuerza= 411
+  Crawford, B.                        links=141  fuerza= 402
+  Duschl, R.                          links=111  fuerza= 318
+  Capps, D.                           links=112  fuerza= 299
+  Lederman, J.                        links=101  fuerza= 296
+  Hodson, D.                          links= 94  fuerza= 281
+  Bartos, S.                          links= 88  fuerza= 259
+  Bell, R.                            links= 85  fuerza= 256
+  Akerson, V.                         links= 82  fuerza= 235
+  Tsai, C.                            links= 86  fuerza= 223
+  Collins, S.                         links= 77  fuerza= 212
+  Bartels, S.                         links= 74  fuerza= 208
+
+INSTRUCCIONES PARA VOSVIEWER:
+  1. Create > Create a map based on network data
+  2. Advanced → VOSviewer network file: code/data/cocitacion_network.txt
+  3. VOSviewer map file: code/data/cocitacion_map.txt
+  4. OK → el mapa se genera con nodos dimensionados por co-citación
+============================================================
